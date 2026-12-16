@@ -1,0 +1,13 @@
+{
+  "appName": "Discover Popayán",
+  "home": "Home",
+  "buttonUnity":"Play Game",
+  "destinations": "Destinations",
+  "categories": "Categories",
+  "favorites": "Favorites",
+  "settings": "Settings",
+  "selectLanguage": "Select language",
+  "spanish": "Spanish",
+  "english": "English",
+  "french": "French"
+}
