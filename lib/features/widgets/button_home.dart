@@ -5,15 +5,17 @@ import 'package:flutter/material.dart';
 class ButtonHome extends StatelessWidget {
   const ButtonHome({
     super.key, 
-    required this.title
+    required this.title, 
+    this.onPressed
   });
 
   final String title;
+  final VoidCallback? onPressed;
 
   @override
   Widget build(BuildContext context) {
     return ElevatedButton(
-      onPressed: () {}, 
+      onPressed: onPressed, 
       style: ButtonStyle(
         backgroundColor: WidgetStatePropertyAll(Colors.blueGrey)
       ),
