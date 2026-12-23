@@ -50,6 +50,7 @@ class HomeWhiteCity extends StatelessWidget {
             Text(l10n.destinations),
 
             ButtonHome(title: l10n.buttonUnity),
+            //CXomentarios
 
             
           ],
