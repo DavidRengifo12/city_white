@@ -1,12 +1,15 @@
 {
   "appName": "Descubre Popayán",
   "home": "Inicio",
+  "searchPlace": "Buscar lugar",
   "buttonUnity":"Iniciar Juego",
+  "buttonLearn":"Aprende",
   "destinations": "Destinos",
   "categories": "Categorías",
   "favorites": "Favoritos",
   "settings": "Configuración",
   "selectLanguage": "Seleccionar idioma",
+  "countryCity":"País / Ciudad",
   "spanish": "Español",
   "english": "Inglés",
   "french": "Francés"

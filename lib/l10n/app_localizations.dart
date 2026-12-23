@@ -110,11 +110,23 @@ abstract class AppLocalizations {
   /// **'Inicio'**
   String get home;
 
+  /// No description provided for @searchPlace.
+  ///
+  /// In es, this message translates to:
+  /// **'Buscar lugar'**
+  String get searchPlace;
+
   /// No description provided for @buttonUnity.
   ///
   /// In es, this message translates to:
   /// **'Iniciar Juego'**
   String get buttonUnity;
+
+  /// No description provided for @buttonLearn.
+  ///
+  /// In es, this message translates to:
+  /// **'Aprende'**
+  String get buttonLearn;
 
   /// No description provided for @destinations.
   ///
@@ -145,6 +157,12 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Seleccionar idioma'**
   String get selectLanguage;
+
+  /// No description provided for @countryCity.
+  ///
+  /// In es, this message translates to:
+  /// **'País / Ciudad'**
+  String get countryCity;
 
   /// No description provided for @spanish.
   ///

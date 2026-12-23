@@ -15,7 +15,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get home => 'Inicio';
 
   @override
+  String get searchPlace => 'Buscar lugar';
+
+  @override
   String get buttonUnity => 'Iniciar Juego';
+
+  @override
+  String get buttonLearn => 'Aprende';
 
   @override
   String get destinations => 'Destinos';
@@ -31,6 +37,9 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Seleccionar idioma';
+
+  @override
+  String get countryCity => 'País / Ciudad';
 
   @override
   String get spanish => 'Español';
